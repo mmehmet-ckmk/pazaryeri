@@ -1,0 +1,72 @@
+[
+    {
+        "merchantSku": "CMTKAR122",
+        "price": "305,68",
+        "stock": "24"
+    },
+    {
+        "merchantSku": "CMTKAR123",
+        "price": "280,40",
+        "stock": "13"
+    },
+    {
+        "merchantSku": "CMTPG009",
+        "price": "322,15",
+        "stock": "8"
+    },
+    {
+        "merchantSku": "CMTAND135",
+        "price": "7335,05",
+        "stock": "12"
+    },
+    {
+        "merchantSku": "CMTRFL071",
+        "price": "1009,35",
+        "stock": "3"
+    },
+    {
+        "merchantSku": "CMTRFL049",
+        "price": "681,79",
+        "stock": "4"
+    },
+    {
+        "merchantSku": "CMTRFL040",
+        "price": "736,36",
+        "stock": "6"
+    },
+    {
+        "merchantSku": "CMTRFL036",
+        "price": "791,03",
+        "stock": "8"
+    },
+    {
+        "merchantSku": "CMTRFL035",
+        "price": "621,99",
+        "stock": "12"
+    },
+    {
+        "merchantSku": "CMTKNR005",
+        "price": "334,80",
+        "stock": "5"
+    },
+    {
+        "merchantSku": "CMTVLG016",
+        "price": "959,03",
+        "stock": "3"
+    },
+    {
+        "merchantSku": "CMTVLG017",
+        "price": "1156,33",
+        "stock": "3"
+    },
+    {
+        "merchantSku": "CMTVLG003",
+        "price": "600,20",
+        "stock": "3"
+    },
+    {
+        "merchantSku": "CMTAPC006",
+        "price": "792,86",
+        "stock": "18"
+    }
+]

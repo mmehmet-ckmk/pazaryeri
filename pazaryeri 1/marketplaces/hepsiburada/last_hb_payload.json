@@ -1,0 +1,21 @@
+[
+    {
+        "categoryId": 60000448,
+        "merchant": "6c157bcf-77a6-4bba-8c0c-cc3f821a03f2",
+        "attributes": {
+            "merchantSku": "CMTFTH081",
+            "VaryantGroupID": "GRP-1346",
+            "Barcode": "8690000051960",
+            "UrunAdi": "Akvaryum Filtre Süngeri Kalın Gözenekli Siyah 10 PPI 50x50x5 cm.",
+            "UrunAciklamasi": "Akvaryum Filtre Süngeri Kalın Gözenekli Siyah 10 PPI 50x50x5 cm.",
+            "Marka": "White Balance",
+            "GarantiSuresi": 12,
+            "kg": "1",
+            "price": "1083,03",
+            "stock": "78",
+            "Image1": "https://www.cmticaret.com/i/l/000/0003546_akvaryum-filtre-sungeri-kalin-gozenekli-siyah-10-ppi-50x50x5-cm.jpeg",
+            "tax_vat_rate": "0",
+            "dispatchTime": 0
+        }
+    }
+]

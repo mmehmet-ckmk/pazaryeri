@@ -1,0 +1,110 @@
+[
+    {
+        "merchantSku": "CMTCRY072",
+        "availableStock": 7
+    },
+    {
+        "merchantSku": "CMTAND526",
+        "availableStock": 10
+    },
+    {
+        "merchantSku": "CMTAND525",
+        "availableStock": 5
+    },
+    {
+        "merchantSku": "CMTAND519",
+        "availableStock": 10
+    },
+    {
+        "merchantSku": "CMTAND518",
+        "availableStock": 15
+    },
+    {
+        "merchantSku": "CMTKAR122",
+        "availableStock": 14
+    },
+    {
+        "merchantSku": "CMTKAR123",
+        "availableStock": 13
+    },
+    {
+        "merchantSku": "CMTPG009",
+        "availableStock": 8
+    },
+    {
+        "merchantSku": "CMTAND135",
+        "availableStock": 12
+    },
+    {
+        "merchantSku": "CMTRFL096",
+        "availableStock": 29
+    },
+    {
+        "merchantSku": "CMTRFL078",
+        "availableStock": 23
+    },
+    {
+        "merchantSku": "CMTRFL073",
+        "availableStock": 3
+    },
+    {
+        "merchantSku": "CMTRFL072",
+        "availableStock": 3
+    },
+    {
+        "merchantSku": "CMTRFL071",
+        "availableStock": 3
+    },
+    {
+        "merchantSku": "CMTRFL070",
+        "availableStock": 5
+    },
+    {
+        "merchantSku": "CMTRFL049",
+        "availableStock": 4
+    },
+    {
+        "merchantSku": "CMTRFL048",
+        "availableStock": 14
+    },
+    {
+        "merchantSku": "CMTRFL041",
+        "availableStock": 10
+    },
+    {
+        "merchantSku": "CMTRFL040",
+        "availableStock": 6
+    },
+    {
+        "merchantSku": "CMTRFL036",
+        "availableStock": 7
+    },
+    {
+        "merchantSku": "CMTRFL035",
+        "availableStock": 12
+    },
+    {
+        "merchantSku": "CMTKNR005",
+        "availableStock": 5
+    },
+    {
+        "merchantSku": "CMTVLG016",
+        "availableStock": 3
+    },
+    {
+        "merchantSku": "CMTVLG017",
+        "availableStock": 3
+    },
+    {
+        "merchantSku": "CMTVLG003",
+        "availableStock": 3
+    },
+    {
+        "merchantSku": "CMTAPC006",
+        "availableStock": 18
+    },
+    {
+        "merchantSku": "CMTFTH086",
+        "availableStock": 74
+    }
+]
